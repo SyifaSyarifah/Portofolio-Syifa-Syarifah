@@ -41,7 +41,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
         className="animate-modal-enter p-0 rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface max-w-4xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        <header className="p-gutter-md md:p-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant flex items-start justify-between gap-gutter-md">
+        <header className="p-gutter-md md:p-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant flex items-start justify-between gap-gutter-md shrink-0">
           <div className="flex flex-col gap-gutter-xs">
             <p
               id="modal-project-meta"
@@ -71,11 +71,11 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           className="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md overflow-y-auto"
         >
           {project.image && (
-            <div className="w-full rounded-md overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container">
+            <div className="w-full shrink-0 rounded-md overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container dark:bg-dark-surface-container">
               <img
                 src={project.image}
                 alt={project.imageAlt ?? `Preview ${project.title}`}
-                className="w-full max-h-[28rem] object-contain mx-auto"
+                className="block w-full h-auto max-h-[28rem] object-contain mx-auto"
               />
             </div>
           )}
@@ -115,7 +115,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           </div>
         </div>
 
-        <footer className="p-gutter-md md:p-gutter-lg border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-end gap-gutter-sm">
+        <footer className="p-gutter-md md:p-gutter-lg border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-end gap-gutter-sm shrink-0">
           <button
             type="button"
             onClick={onClose}

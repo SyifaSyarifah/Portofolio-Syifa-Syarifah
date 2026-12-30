@@ -13,9 +13,9 @@ export function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
           {/* Portrait (clean editorial frame) */}
           <div className="order-1 lg:order-2 lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="w-full max-w-xs sm:max-w-sm rounded-lg overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 p-1.5 shadow-sm">
+            <div className="w-full max-w-[260px] sm:max-w-sm rounded-lg overflow-hidden border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest/90 dark:bg-dark-surface-container-low/90 p-1.5 shadow-sm">
               {imgError ? (
-                <div className="w-full aspect-[4/3] lg:aspect-[4/5] rounded bg-light-surface-container dark:bg-dark-surface-container flex flex-col items-center justify-center gap-2 text-light-primary dark:text-dark-primary">
+                <div className="w-full aspect-[4/5] rounded bg-light-surface-container dark:bg-dark-surface-container flex flex-col items-center justify-center gap-2 text-light-primary dark:text-dark-primary">
                   <span className="font-headline text-display-lg tracking-tight">SS</span>
                   <span className="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
                     Tambahkan public/profile_photo.jpeg
@@ -26,7 +26,7 @@ export function Hero() {
                   src={PROFILE.portraitUrl}
                   alt={PROFILE.portraitAlt}
                   onError={() => setImgError(true)}
-                  className="w-full aspect-[4/3] lg:aspect-[4/5] object-cover object-top rounded"
+                  className="w-full aspect-[4/5] object-cover object-top rounded"
                 />
               )}
             </div>

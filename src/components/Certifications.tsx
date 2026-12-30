@@ -30,7 +30,7 @@ export function Certifications({ onViewCertificate }: CertificationsProps) {
           </h2>
           <p className="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
             Klik baris untuk melihat nomor registrasi, detail evaluasi, dan pratinjau sertifikat
-            (mode lihat saja tanpa unduh).
+            (mode lihat saja).
           </p>
         </div>
 
@@ -74,9 +74,8 @@ export function Certifications({ onViewCertificate }: CertificationsProps) {
                           </div>
 
                           <span
-                            className={`material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-200 self-end sm:self-center shrink-0 ${
-                              isOpen ? 'rotate-180' : ''
-                            }`}
+                            className={`material-symbols-outlined text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant transition-transform duration-200 self-end sm:self-center shrink-0 ${isOpen ? 'rotate-180' : ''
+                              }`}
                             aria-hidden="true"
                           >
                             expand_more

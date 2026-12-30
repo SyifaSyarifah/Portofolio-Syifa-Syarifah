@@ -207,7 +207,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
                 <span className="material-symbols-outlined text-body-lg" aria-hidden="true">
                   visibility
                 </span>
-                <span>Pratinjau saja (tanpa unduh)</span>
+                <span>Pratinjau Sertifikasi</span>
               </span>
             </div>
             <h2 id="cert-modal-title" className="font-headline text-title-lg truncate">
@@ -232,11 +232,11 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
 
         {/* Viewer Body */}
         <div
-          className="flex-1 overflow-auto bg-light-surface-container dark:bg-dark-surface-container-lowest p-4 sm:p-6 flex items-start justify-center min-h-[320px]"
+          className="flex-1 overflow-auto overscroll-contain touch-pan-x touch-pan-y bg-light-surface-container dark:bg-dark-surface-container-lowest p-4 sm:p-6 min-h-[320px]"
           onContextMenu={(e) => e.preventDefault()}
         >
           {status === 'loading' && (
-            <div className="my-auto py-12 flex flex-col items-center gap-3 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <div className="h-full min-h-[260px] py-12 flex flex-col items-center justify-center gap-3 text-light-on-surface-variant dark:text-dark-on-surface-variant">
               <span className="material-symbols-outlined text-headline-md animate-pulse" aria-hidden="true">
                 description
               </span>
@@ -245,7 +245,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
           )}
 
           {status === 'missing' && (
-            <div className="my-auto max-w-md py-10 px-4 text-center flex flex-col items-center gap-3">
+            <div className="h-full min-h-[260px] mx-auto max-w-md py-10 px-4 text-center flex flex-col items-center justify-center gap-3">
               <span
                 className="material-symbols-outlined text-headline-lg text-light-secondary dark:text-dark-secondary"
                 aria-hidden="true"
@@ -264,7 +264,7 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
           )}
 
           {status === 'error' && (
-            <div className="my-auto max-w-md py-10 px-4 text-center flex flex-col items-center gap-3">
+            <div className="h-full min-h-[260px] mx-auto max-w-md py-10 px-4 text-center flex flex-col items-center justify-center gap-3">
               <span
                 className="material-symbols-outlined text-headline-lg text-light-error dark:text-dark-error"
                 aria-hidden="true"
@@ -279,13 +279,13 @@ export function CertificateModal({ certificate, onClose }: CertificateModalProps
           )}
 
           {status === 'ready' && (
-            <div className="relative shadow-lg rounded overflow-hidden bg-white">
+            <div className="relative w-fit mx-auto shadow-lg rounded bg-white">
               <canvas
                 ref={canvasRef}
                 draggable={false}
                 onContextMenu={(e) => e.preventDefault()}
                 onDragStart={(e) => e.preventDefault()}
-                className="block select-none pointer-events-none"
+                className="block max-w-none select-none pointer-events-none rounded"
                 aria-label={`Halaman ${pageNum} dari ${certificate.title}`}
               />
             </div>
