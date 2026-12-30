@@ -1,0 +1,530 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-padding-top: 4.5rem;
+  }
+
+  .material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ================================
+   Atmospheric Hero & Background Animations
+   Light Mode: Alpine Mountains, Sun Rays, Drifting Clouds & Soaring Birds
+   Dark Mode: Twinkling Starfield, Shooting Stars, Glowing Moon & Mountain Mist
+   ================================ */
+
+@keyframes cloudDriftSlow {
+  0% {
+    transform: translateX(-18vw) translateY(0px);
+  }
+
+  50% {
+    transform: translateX(6vw) translateY(-6px);
+  }
+
+  100% {
+    transform: translateX(-18vw) translateY(0px);
+  }
+}
+
+@keyframes cloudDriftFast {
+  0% {
+    transform: translateX(16vw) translateY(0px);
+  }
+
+  50% {
+    transform: translateX(-10vw) translateY(6px);
+  }
+
+  100% {
+    transform: translateX(16vw) translateY(0px);
+  }
+}
+
+@keyframes cloudGlideAcross {
+  0% {
+    transform: translateX(-35%);
+  }
+
+  100% {
+    transform: translateX(135vw);
+  }
+}
+
+@keyframes mistFloat {
+
+  0%,
+  100% {
+    transform: translateX(-2%) translateY(0px);
+    opacity: 0.55;
+  }
+
+  50% {
+    transform: translateX(2%) translateY(-5px);
+    opacity: 0.85;
+  }
+}
+
+@keyframes sunPulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes sunRaySpin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes birdGlide {
+  0% {
+    transform: translateX(-8vw) translateY(0px);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 0.7;
+  }
+
+  30% {
+    transform: translateX(26vw) translateY(-14px);
+  }
+
+  60% {
+    transform: translateX(62vw) translateY(6px);
+  }
+
+  92% {
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translateX(108vw) translateY(-10px);
+    opacity: 0;
+  }
+}
+
+@keyframes wingFlap {
+
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+
+  50% {
+    transform: scaleY(0.45);
+  }
+}
+
+@keyframes moonGlow {
+
+  0%,
+  100% {
+    transform: scale(1) translateY(0px);
+    opacity: 0.88;
+  }
+
+  50% {
+    transform: scale(1.05) translateY(-5px);
+    opacity: 1;
+  }
+}
+
+@keyframes starTwinkle {
+
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes shootingStar {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(-32deg);
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  35% {
+    transform: translate3d(-320px, 195px, 0) rotate(-32deg);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate3d(-320px, 195px, 0) rotate(-32deg);
+    opacity: 0;
+  }
+}
+
+@keyframes mountainBreath {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawerSlideIn {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes toastEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-cloud-slow {
+  animation: cloudDriftSlow 26s ease-in-out infinite;
+}
+
+.animate-cloud-fast {
+  animation: cloudDriftFast 18s ease-in-out infinite;
+}
+
+.animate-cloud-glide-1 {
+  animation: cloudGlideAcross 52s linear infinite;
+}
+
+.animate-cloud-glide-2 {
+  animation: cloudGlideAcross 74s linear -28s infinite;
+}
+
+.animate-cloud-glide-3 {
+  animation: cloudGlideAcross 40s linear -12s infinite;
+}
+
+.animate-mist-float {
+  animation: mistFloat 12s ease-in-out infinite;
+}
+
+.animate-sun-pulse {
+  animation: sunPulse 7s ease-in-out infinite;
+}
+
+.animate-sun-rays {
+  animation: sunRaySpin 60s linear infinite;
+}
+
+.animate-bird-glide {
+  animation: birdGlide 24s linear infinite;
+}
+
+.animate-bird-wing {
+  transform-origin: center;
+  animation: wingFlap 1.2s ease-in-out infinite;
+}
+
+.animate-moon-glow {
+  animation: moonGlow 6s ease-in-out infinite;
+}
+
+.animate-star-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: starTwinkle 4s ease-in-out infinite;
+}
+
+.animate-shooting-star {
+  animation: shootingStar 7s linear infinite;
+}
+
+.animate-mountain-breath {
+  animation: mountainBreath 14s ease-in-out infinite;
+}
+
+.animate-modal-enter {
+  animation: modalEnter 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-drawer-in {
+  animation: drawerSlideIn 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-toast-enter {
+  animation: toastEnter 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+/* ================================
+   Below-Hero Scoped Ambient Background Animations
+   (Does not affect Hero section)
+   ================================ */
+
+@keyframes auroraOrbDrift1 {
+  0% {
+    transform: translate3d(-6%, -4%, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(14%, 8%, 0) scale(1.14);
+  }
+
+  100% {
+    transform: translate3d(-2%, 14%, 0) scale(0.94);
+  }
+}
+
+@keyframes auroraOrbDrift2 {
+  0% {
+    transform: translate3d(6%, 0%, 0) scale(1.06);
+  }
+
+  50% {
+    transform: translate3d(-12%, -10%, 0) scale(0.92);
+  }
+
+  100% {
+    transform: translate3d(4%, 10%, 0) scale(1.1);
+  }
+}
+
+@keyframes auroraOrbDrift3 {
+  0% {
+    transform: translate3d(-8%, 6%, 0) scale(0.96);
+  }
+
+  50% {
+    transform: translate3d(12%, -8%, 0) scale(1.15);
+  }
+
+  100% {
+    transform: translate3d(-4%, -3%, 0) scale(1.04);
+  }
+}
+
+@keyframes auroraRibbonWave {
+  0% {
+    transform: translate3d(-4%, 0%, 0) skewY(-1deg) scaleY(1);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: translate3d(4%, -2%, 0) skewY(1.2deg) scaleY(1.08);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate3d(-2%, 2%, 0) skewY(-0.5deg) scaleY(0.96);
+    opacity: 0.75;
+  }
+}
+
+@keyframes ambientMoteFloat {
+  0% {
+    transform: translate3d(0, 12px, 0) scale(0.9);
+    opacity: 0;
+  }
+
+  18% {
+    opacity: 0.85;
+  }
+
+  82% {
+    opacity: 0.75;
+  }
+
+  100% {
+    transform: translate3d(18px, -110px, 0) scale(1.12);
+    opacity: 0;
+  }
+}
+
+@keyframes ambientStarTwinkle {
+
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.75);
+  }
+
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes dotShimmerDark {
+
+  0%,
+  100% {
+    opacity: 0.1;
+  }
+
+  50% {
+    opacity: 0.16;
+  }
+}
+
+@keyframes dotShimmerLight {
+
+  0%,
+  100% {
+    opacity: 0.16;
+  }
+
+  50% {
+    opacity: 0.22;
+  }
+}
+
+.animate-aurora-orb-1 {
+  will-change: transform;
+  animation: auroraOrbDrift1 16s ease-in-out infinite alternate;
+}
+
+.animate-aurora-orb-2 {
+  will-change: transform;
+  animation: auroraOrbDrift2 19s ease-in-out infinite alternate;
+}
+
+.animate-aurora-orb-3 {
+  will-change: transform;
+  animation: auroraOrbDrift3 15s ease-in-out infinite alternate;
+}
+
+.animate-aurora-ribbon {
+  will-change: transform, opacity;
+  animation: auroraRibbonWave 18s ease-in-out infinite alternate;
+}
+
+.animate-ambient-mote {
+  will-change: transform, opacity;
+  animation: ambientMoteFloat 14s ease-in-out infinite;
+}
+
+.animate-ambient-star {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ambientStarTwinkle 4.5s ease-in-out infinite;
+}
+
+.animate-dot-shimmer-dark {
+  animation: dotShimmerDark 9s ease-in-out infinite;
+}
+
+.animate-dot-shimmer-light {
+  animation: dotShimmerLight 9s ease-in-out infinite;
+}
+
+.section-dot-mask {
+  -webkit-mask-image: radial-gradient(ellipse 90% 92% at 50% 50%, #000 40%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 92% at 50% 50%, #000 40%, transparent 100%);
+}
+
+@media print {
+  .cert-viewer-protected {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .animate-aurora-orb-1,
+  .animate-aurora-orb-2,
+  .animate-aurora-orb-3,
+  .animate-aurora-ribbon,
+  .animate-ambient-mote,
+  .animate-ambient-star,
+  .animate-dot-shimmer-dark,
+  .animate-dot-shimmer-light,
+  .animate-cloud-slow,
+  .animate-cloud-fast,
+  .animate-cloud-glide-1,
+  .animate-cloud-glide-2,
+  .animate-cloud-glide-3,
+  .animate-mist-float,
+  .animate-sun-pulse,
+  .animate-sun-rays,
+  .animate-bird-glide,
+  .animate-bird-wing,
+  .animate-moon-glow,
+  .animate-star-twinkle,
+  .animate-shooting-star,
+  .animate-mountain-breath,
+  .animate-modal-enter,
+  .animate-drawer-in,
+  .animate-toast-enter {
+    animation: none !important;
+  }
+}

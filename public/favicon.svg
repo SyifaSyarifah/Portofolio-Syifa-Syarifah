@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#09436B"/>
+  <defs>
+    <mask id="fav-moon">
+      <rect width="64" height="64" fill="black"/>
+      <circle cx="43" cy="18" r="8" fill="white"/>
+      <circle cx="47" cy="15.5" r="6.8" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#fav-moon)">
+    <circle cx="43" cy="18" r="8" fill="#F8EFC8"/>
+  </g>
+  <path d="M6 50L22 25L33 41L42 29L58 50H6Z" fill="#ECF4FF"/>
+  <path d="M22 25L27 33L24 31L22 34L20 31L17 33L22 25Z" fill="#FFFFFF"/>
+  <path d="M6 50L20 38L34 48L46 39L58 50H6Z" fill="#B4C1FF"/>
+</svg>
